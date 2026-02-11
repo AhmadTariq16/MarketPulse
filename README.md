@@ -1,1 +1,1 @@
-"# Market Pulse" 
+# Market Pulse

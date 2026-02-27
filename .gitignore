@@ -1,1 +1,51 @@
-venv
+# ── Virtual environments ───────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Secrets ────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python cache & compiled files ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pyw
+
+# ── Packaging & distribution ───────────────────────────────────────
+*.egg-info/
+dist/
+build/
+*.egg
+wheels/
+
+# ── Testing & coverage ─────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── Type checkers ──────────────────────────────────────────────────
+.mypy_cache/
+.ruff_cache/
+
+# ── MarketPulse runtime output ─────────────────────────────────────
+logs/
+output/
+
+# ── Claude Code internals ──────────────────────────────────────────
+.claude/
+
+# ── OS artifacts ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor ───────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.user
